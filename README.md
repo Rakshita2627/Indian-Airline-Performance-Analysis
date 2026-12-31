@@ -111,8 +111,8 @@ The two dashboards provide complementary views of airline performance, flight st
 Project Files
 - [Tableau Dashboard](Indian_Airline_Analytics.twbx)
 - [Dataset](Indian_Airline_Data.csv)
-- [Dashboard 1](airline_dashboard1.png)
-- [Dashboard 2](airline_dashboard2.png)
+- [Dashboard 1](dashboard1.png)
+- [Dashboard 2](dashboard2.png)
 - [Project Presentation](Indian_Airline_Presentation.pptx)
 
 Future Scope
