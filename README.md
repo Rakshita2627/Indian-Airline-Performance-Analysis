@@ -77,10 +77,10 @@ Explores:
 
 Dashboard Preview
 Airline Performance Overview
-![Airline Dashboard 1](airline_dashboard1.png)
+![Airline Dashboard 1](dashboard1.png)
 
 Flight Delays & Route Analysis
-![Airline Dashboard 2](airline_dashboard2.png)
+![Airline Dashboard 2](dashboard2.png)
 
 Key Findings & Business Recommendations
 1. Flight Status Analysis
@@ -109,11 +109,10 @@ This project demonstrates how Tableau can transform flight-level data into inter
 The two dashboards provide complementary views of airline performance, flight status and delay patterns. Interactive filters allow users to explore the data by airline and weather condition.
 
 Project Files
-- [Tableau Dashboard](Indian_Airline_Analytics.twbx)
-- [Dataset](Indian_Airline_Data.csv)
+- [Tableau Dashboard](Indian_Airline_dashboard.twbx)
+- [Dataset](Indian-Airline-Dataset.csv)
 - [Dashboard 1](dashboard1.png)
 - [Dashboard 2](dashboard2.png)
-- [Project Presentation](Indian_Airline_Presentation.pptx)
 
 Future Scope
 
@@ -124,6 +123,6 @@ Future Scope
 
 ---
 
-**Project by:** Rakshita Tapase
+Project by:Rakshita Tapase
 
-**Project Type:** Data Analytics | Tableau
+Project Type: Data Analytics | Tableau
