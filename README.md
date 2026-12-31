@@ -109,7 +109,7 @@ This project demonstrates how Tableau can transform flight-level data into inter
 The two dashboards provide complementary views of airline performance, flight status and delay patterns. Interactive filters allow users to explore the data by airline and weather condition.
 
 Project Files
-- [Tableau Dashboard](Indian_Airline_dashboard.twbx)
+- [Tableau Dashboard](Indian-Airline-dashboard.twbx)
 - [Dataset](Indian-Airline-Dataset.csv)
 - [Dashboard 1](dashboard1.png)
 - [Dashboard 2](dashboard2.png)
